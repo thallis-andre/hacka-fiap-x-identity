@@ -109,8 +109,8 @@ jobs:
           build-args: |
             target=fiap-x-identity
           tags: |
-            gm50x/fiap-x-identity:latest
-            gm50x/fiap-x-identity:v${{ github.run_number }}
+            thallisandre439/fiap-x-identity:latest
+            thallisandre439/fiap-x-identity:v${{ github.run_number }}
   deploy:
     name: 'Deploy Application'
     runs-on: ubuntu-latest
