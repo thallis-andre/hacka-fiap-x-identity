@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: fiap-x-identity-app
-          image: gm50x/fiap-x-identity:latest
+          image: thallisandre439/fiap-x-identity:latest
           imagePullPolicy: Always
           envFrom:
             - secretRef:
